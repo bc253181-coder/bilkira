@@ -17,6 +17,8 @@ Alat percuma dan sumber terbuka untuk meminta wang anda semula tanpa rasa segan.
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0b6a4b" alt="Lesen MIT"></a>
 </p>
 
+<p align="center"><a href="https://bc253181-coder.github.io/bilkira/film/?lang=ms"><img src="docs/film/play-ms.jpg" alt="Tonton filem 80 saat" width="100%"></a><br><a href="https://bc253181-coder.github.io/bilkira/film/?lang=ms"><b>Tonton filem 80 saat</b></a></p>
+
 ![Pautan bil dibuat, dibuka dan dijawab](docs/demo.gif)
 
 ## Mengapa

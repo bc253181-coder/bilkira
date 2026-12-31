@@ -17,6 +17,8 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0b6a4b" alt="MIT licence"></a>
 </p>
 
+<p align="center"><a href="https://bc253181-coder.github.io/bilkira/film/?lang=zh"><img src="docs/film/play-zh.jpg" alt="看 80 秒宣传片" width="100%"></a><br><a href="https://bc253181-coder.github.io/bilkira/film/?lang=zh"><b>看 80 秒宣传片</b></a></p>
+
 ![生成账单链接、对方打开并回应](docs/demo.gif)
 
 ## 为什么做这个

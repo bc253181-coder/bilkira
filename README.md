@@ -17,6 +17,8 @@ A free, open-source tool for asking for your money back without the awkward text
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0b6a4b" alt="MIT licence"></a>
 </p>
 
+<p align="center"><a href="https://bc253181-coder.github.io/bilkira/film/?lang=en"><img src="docs/film/play-en.jpg" alt="Watch the 80-second film" width="100%"></a><br><a href="https://bc253181-coder.github.io/bilkira/film/?lang=en"><b>Watch the 80-second film</b></a></p>
+
 ![A bill link being made, opened and answered](docs/demo.gif)
 
 ## Why
