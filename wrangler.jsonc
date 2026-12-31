@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "bilkira",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // Cloudflare fills in a real database when you use the deploy button.
+  "d1_databases": [{ "binding": "DB", "database_name": "bilkira", "database_id": "00000000-0000-0000-0000-000000000000" }],
+  // Checks for due reminders every 15 minutes. Uses 1 of the 5 free triggers.
+  "triggers": { "crons": ["*/15 * * * *"] }
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilkira | Send the bill, not the awkward text</title>
+<meta name="description" content="Turn what you're owed into one link. They can pay, pick a date or split it. Free, open source, no account.">
+<meta property="og:title" content="Bilkira: send the bill, not the awkward text">
+<meta property="og:description" content="Turn what you're owed into one link. They can pay, pick a date or split it. Free and open source.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff9fc2">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.js">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="landing.css">
+<script type="module" src="js/landing.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<div class="mark" aria-hidden="true"><i>B</i><i>I</i><i>L</i><i>K</i><i>I</i><i>R</i><i>A</i></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<svg id="wires" aria-hidden="true"></svg>
+<header class="nav"><span id="logo"></span>
+  <nav aria-label="Main"><a href="#how" data-t="nHow">How it works</a><a href="#plan" data-t="nPlan">Reminders</a><a href="#deploy" data-t="nRun">Run your own</a><a data-repo href="#">GitHub</a></nav>
+  <button type="button" id="sound" aria-pressed="false" data-t="nSound">Sound</button><span id="lang"></span></header>
+<main id="main">
+
+<section class="ch c0" data-ch="0"><div class="pin">
+  <div class="h-left"><h1 data-t="h1">Send the bill, not the awkward text.</h1><p data-t="lead">Turn what you’re owed into one link. They can pay, pick a date or split it.</p></div>
+  <form id="quick" novalidate><p id="say"></p><button class="btn" data-t="qGo">Make the link</button><p class="fine" data-t="fine">Free and open source. No account, and nothing you type leaves your browser.</p></form>
+</div></section>
+
+<section class="ch c1" data-ch="1"><div class="pin">
+  <h2 data-t="s1">You know this feeling.</h2><p data-t="s1p">You type it, delete it, and type it again. Then you say nothing for another week.</p>
+</div></section>
+
+<section class="ch c2" data-ch="2" id="how"><div class="pin">
+  <h2 data-t="s2">Print a bill instead.</h2><p data-t="s2p">What it was for, how much, and when. It isn’t you asking. It’s just the bill.</p>
+</div></section>
+
+<section class="ch c3" data-ch="3"><div class="pin">
+  <h2 data-t="s3">Send it as a link.</h2><p data-t="s3p">The whole bill is folded into the address itself. Drop it into the chat you already have. They don’t install anything or sign up.</p>
+</div></section>
+
+<section class="ch c4" data-ch="4"><div class="pin"><div class="side">
+  <h2 data-t="s4">Now it’s their move.</h2><p data-t="s4p">Be them for a second. Press one.</p>
+  <div class="moves" id="moves" role="group"></div>
+  <figure class="said" aria-live="polite"><figcaption data-t="s4c">You receive</figcaption><p id="reply"></p></figure>
+</div></div></section>
+
+<section class="ch c5" data-ch="5" id="plan"><div class="pin"><div class="side">
+  <h2 data-t="p1">Six reminders. Then it stops.</h2><p data-t="p1p">Each hole is a day your own bot nudges you, never them. Not before 10am, not after 8pm, three a week at most.</p>
+  <label class="slide"><span id="promise"></span><input type="range" id="shift" min="0" max="28" value="0"></label>
+  <div class="holes" id="holes" role="group"></div>
+  <figure class="said" aria-live="polite"><figcaption id="saidAt"></figcaption><p id="said"></p></figure>
+</div></div></section>
+
+<section class="ch c6" data-ch="6"><div class="pin">
+  <h2 data-t="y1">Open it up. There’s no one in here but you.</h2>
+  <dl>
+    <div data-part="key_go"><dt data-t="y2">The money</dt><dd data-t="y2p">Goes straight to your account. We only show your own QR code or bank details.</dd></div>
+    <div data-part="lcd"><dt data-t="y3">Names and amounts</dt><dd data-t="y3p">Live inside the link, or in a database in your own Cloudflare account.</dd></div>
+    <div data-part="key_7"><dt data-t="y4">Passwords and tokens</dt><dd data-t="y4p">Encrypted secrets in your account. Never in the code, never sent to us.</dd></div>
+    <div data-part="base"><dt data-t="y5">Tracking</dt><dd data-t="y5p">None. No analytics, no outside scripts, not even a font from somewhere else.</dd></div>
+  </dl>
+</div></section>
+
+<section class="ch solid" data-ch="7" id="deploy">
+  <div class="run">
+    <h2 data-t="r1">Want the reminders? Run your own bot.</h2>
+    <p class="lead" data-t="r1p">It lives in your Cloudflare account, on the free plan. We don’t host it, so we can’t switch it off.</p>
+    <ol>
+      <li><h3 data-t="r2">Press deploy</h3><p data-t="r2p">Sign in to GitHub and Cloudflare. The code is copied to your account and the database is created for you.</p></li>
+      <li><h3 data-t="r3">Fill in two boxes</h3><p data-t="r3p">A password you choose, and a Telegram bot token, which is free from @BotFather.</p></li>
+      <li><h3 data-t="r4">Link your phone</h3><p data-t="r4p">Open your dashboard, tap Connect Telegram, and add your first bill.</p></li>
+    </ol>
+    <div class="acts"><a class="btn" data-deploy href="#" data-t="rGo">Deploy to Cloudflare</a><a class="btn line" href="app/?demo" data-t="rDemo">Try the dashboard</a></div>
+  </div>
+  <div class="wont">
+    <h2 data-t="w1">What it won’t do</h2>
+    <ul>
+      <li><h3 data-t="w2">Text people by itself</h3><p data-t="w2p">WhatsApp bans automated debt collection, and robots make things worse. You always press send.</p></li>
+      <li><h3 data-t="w3">Threaten anyone</h3><p data-t="w3p">Even the most formal message only states facts and leaves a way to answer.</p></li>
+      <li><h3 data-t="w4">Watch your bank</h3><p data-t="w4p">It can’t see when money lands. They say they’ve paid, you check, you confirm.</p></li>
+      <li><h3 data-t="w5">Force someone to pay</h3><p data-t="w5p">It helps with people who forgot, are embarrassed or are short this month. Not with people who’ve decided not to.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="ch end" data-ch="8"><div class="h-left"><h2 data-t="e1">So, who owes you?</h2><a class="btn" href="new/" data-t="e2">Make a bill link</a></div>
+  <footer><p data-t="f1">From Malay: bil, a bill; kira, to add it up.</p><p><a data-repo href="#" data-t="f2">Source code, MIT licence</a></p></footer></section>
+</main>
+<div class="cur" aria-hidden="true"></div>
+</body>
+</html>
