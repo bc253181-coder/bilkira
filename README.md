@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>Turn what you're owed into one link. They can pay, pick a date or split it.</b><br>
-A free, open-source tool for asking for your money back without the awkward text.
+A free, source-available tool for asking for your money back without the awkward text.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ A free, open-source tool for asking for your money back without the awkward text
 </p>
 
 <p align="center">
-<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0b6a4b" alt="MIT licence"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT%20%2B%20Commons%20Clause-0b6a4b" alt="MIT with Commons Clause"></a>
 </p>
 
 <p align="center"><a href="https://bc253181-coder.github.io/bilkira/film/?lang=en"><img src="docs/film/play-en.jpg" alt="Watch the 80-second film" width="100%"></a><br><a href="https://bc253181-coder.github.io/bilkira/film/?lang=en"><b>Watch the 80-second film</b></a></p>
@@ -58,7 +58,7 @@ Bilkira is a public-good project. There is no fee, no paid version, no ads and n
 
 - **You run it yourself.** Set up your own copy, with your own accounts and your own keys.
 - **We don't operate anything for you.** There is no company, no support desk and no central server. We can't see your bills, we never touch your money, and we don't manage anyone's copy.
-- **Take it and change it.** The code is under the MIT licence. Use it, rename it, build on it.
+- **Use it, change it, but don't sell it.** Use it for yourself or to collect what your own business is owed, and change it as you like. You may not sell it, or charge others for a product or service that is essentially this software.
 
 It comes as is, without a guarantee. Fixes and answers happen when someone has the time.
 
@@ -169,6 +169,6 @@ Open an [issue](https://github.com/bc253181-coder/bilkira/issues). Please leave 
 
 Translations and fixes are welcome. Every page and message comes in English, 华语 and Bahasa Melayu; the wording sits at the top of each file in [`public/js`](public/js). There is no build step: edit, refresh, run `npm test`.
 
-[MIT licence](LICENSE). Third-party files are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
+[MIT licence with the Commons Clause](LICENSE): free to use and change, not to be sold. Third-party files are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
 
 *Bilkira: from Malay,* bil*, a bill;* kira*, to add it up.*

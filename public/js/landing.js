@@ -7,7 +7,7 @@ import Lenis from '../vendor/lenis.js';
 
 const ZH = {
   skip: '跳到正文', nHow: '怎么用', nPlan: '提醒', nRun: '自己部署', nSound: '声音',
-  h1: '发账单，别再憋那句话。', lead: '把别人欠你的钱变成一个链接。对方可以付款、选日期，或者分期。', qGo: '生成链接', fine: '免费开源，不用注册。你填的内容不会离开浏览器。',
+  h1: '发账单，别再憋那句话。', lead: '把别人欠你的钱变成一个链接。对方可以付款、选日期，或者分期。', qGo: '生成链接', fine: '免费、源码公开，不用注册。你填的内容不会离开浏览器。',
   s1: '这种感觉你懂。', s1p: '打了又删，删了又打，最后什么都没说，又拖了一个星期。', s2: '不如打一张账单。', s2p: '什么钱、多少、哪天到期。不是你在开口，是账单在说话。',
   s3: '变成链接，发出去。', s3p: '整张账单就折在网址里。发到你们平时的对话，对方不用装东西，也不用注册。',
   s4: '现在轮到对方了。', s4p: '换你当一下对方，随便按一个。', s4c: '你会收到',
@@ -15,11 +15,11 @@ const ZH = {
   y1: '拆开看，里面只有你自己。', y2: '钱', y2p: '直接进你的账户。我们只显示你自己的收款码或银行账户。', y3: '名字和金额', y3p: '写在链接里，或者存在你自己的 Cloudflare 数据库里。', y4: '密码和密钥', y4p: '以加密 secret 存在你的账号里，不写进代码，也不会传给我们。', y5: '追踪', y5p: '没有。不做统计，不加载外部脚本，连字体都是自带的。',
   r1: '想要提醒？部署你自己的机器人。', r1p: '它跑在你的 Cloudflare 账号里，免费方案就够用。不由我们托管，我们也关不掉它。', rGo: '部署到 Cloudflare', rDemo: '先试用后台', r2: '点部署', r2p: '登录 GitHub 和 Cloudflare，代码会复制到你的账号，数据库自动建好。', r3: '填两个空', r3p: '一个自己定的密码，一个 Telegram 机器人 token，找 @BotFather 免费领。', r4: '连上手机', r4p: '打开后台，点“连接 Telegram”，录入第一张账单。',
   w1: '它不做的事', w2: '自己发消息给别人', w2p: 'WhatsApp 禁止自动催债，机器人催也只会更糟。每一条都由你按发送。', w3: '威胁任何人', w3p: '最正式的那条也只讲事实，并且留一个回应的办法。', w4: '盯着你的银行', w4p: '它看不到钱到了没有。对方说付了，你查账，再由你确认。', w5: '逼人还钱', w5p: '它帮的是忘了的、不好意思的、这个月手头紧的人，帮不了铁了心不还的人。',
-  e1: '所以，谁欠你钱？', e2: '做一张账单链接', f1: '来自马来语：bil 是账单，kira 是算账。', f2: '源代码，MIT 许可',
+  e1: '所以，谁欠你钱？', e2: '做一张账单链接', f1: '来自马来语：bil 是账单，kira 是算账。', f2: '源代码，可自用，不可出售',
 };
 const MS = {
   skip: 'Terus ke kandungan', nHow: 'Cara guna', nPlan: 'Peringatan', nRun: 'Pasang sendiri', nSound: 'Bunyi',
-  h1: 'Hantar bil. Tak\u00a0perlu\u00a0segan.', lead: 'Jadikan hutang orang kepada anda satu pautan. Mereka boleh bayar, pilih tarikh atau bayar ansuran.', qGo: 'Buat pautan', fine: 'Percuma dan sumber terbuka. Tiada akaun, dan apa yang anda taip tidak keluar dari pelayar anda.',
+  h1: 'Hantar bil. Tak\u00a0perlu\u00a0segan.', lead: 'Jadikan hutang orang kepada anda satu pautan. Mereka boleh bayar, pilih tarikh atau bayar ansuran.', qGo: 'Buat pautan', fine: 'Percuma, kod sumber boleh dilihat. Tiada akaun, dan apa yang anda taip tidak keluar dari pelayar anda.',
   s1: 'Anda tahu rasa ini.', s1p: 'Taip, padam, taip semula. Akhirnya senyap sahaja seminggu lagi.', s2: 'Cetak bil sahaja.', s2p: 'Untuk apa, berapa, dan bila. Bukan anda yang meminta. Itu cuma bil.',
   s3: 'Hantar sebagai pautan.', s3p: 'Seluruh bil dilipat ke dalam alamat pautan itu. Hantar dalam sembang yang sedia ada. Mereka tidak perlu pasang atau daftar apa-apa.',
   s4: 'Kini giliran mereka.', s4p: 'Cuba jadi mereka sekejap. Tekan satu.', s4c: 'Anda menerima',
@@ -27,7 +27,7 @@ const MS = {
   y1: 'Bukalah. Hanya anda di dalamnya.', y2: 'Wang', y2p: 'Terus masuk ke akaun anda. Kami hanya memaparkan QR atau butiran bank anda.', y3: 'Nama dan jumlah', y3p: 'Dalam pautan, atau dalam pangkalan data Cloudflare anda sendiri.', y4: 'Kata laluan dan token', y4p: 'Disulitkan dalam akaun anda. Tiada dalam kod, tidak dihantar kepada kami.', y5: 'Penjejakan', y5p: 'Tiada analitik, tiada skrip luar, malah fon pun disertakan sendiri.',
   r1: 'Mahu peringatan? Pasang bot anda sendiri.', r1p: 'Ia berjalan dalam akaun Cloudflare anda, pada pelan percuma. Kami tidak mengehoskannya, jadi kami tidak boleh mematikannya.', rGo: 'Pasang di Cloudflare', rDemo: 'Cuba papan pemuka', r2: 'Tekan butang pasang', r2p: 'Log masuk ke GitHub dan Cloudflare. Kod disalin ke akaun anda dan pangkalan data dibuat untuk anda.', r3: 'Isi dua kotak', r3p: 'Kata laluan pilihan anda, dan token bot Telegram, percuma daripada @BotFather.', r4: 'Sambung telefon anda', r4p: 'Buka papan pemuka, pergi ke Tetapan untuk menyambung Telegram, dan tambah bil pertama anda.',
   w1: 'Apa yang ia tidak buat', w2: 'Mesej orang sendiri', w2p: 'WhatsApp melarang kutipan hutang automatik, dan robot hanya memburukkan keadaan. Andalah yang sentiasa menekan hantar.', w3: 'Mengugut sesiapa', w3p: 'Mesej paling rasmi pun hanya menyatakan fakta dan memberi ruang untuk menjawab.', w4: 'Memerhati bank anda', w4p: 'Ia tidak nampak bila wang masuk. Mereka kata sudah bayar, anda semak, anda sahkan.', w5: 'Memaksa orang membayar', w5p: 'Ia membantu orang yang terlupa, segan atau sempit bulan ini. Bukan orang yang memang tidak mahu bayar.',
-  e1: 'Jadi, siapa hutang anda?', e2: 'Buat pautan bil', f1: 'Bil, dan kira. Itulah Bilkira.', f2: 'Kod sumber, lesen MIT',
+  e1: 'Jadi, siapa hutang anda?', e2: 'Buat pautan bil', f1: 'Bil, dan kira. Itulah Bilkira.', f2: 'Kod sumber: bebas diguna, tidak boleh dijual',
 };
 const D = {
   en: { ex: ['Ahmad', 'dinner', 'Mei'], say: ['', ' owes me RM ', ' for ', '.'], names: ['Who owes you', 'How much', 'What for'], drafts: ['hey, about the dinner', 'sorry to ask, but', 'no rush!! just wondering if'], nothing: 'saved to drafts', press: 'press', moves: ['I’ve paid', 'I’ll pay on a day', 'Split it in three', 'The amount is wrong'], stamps: (d) => [['PAID'], [d, 'his date'], ['IN THREE', 'agreed?'], ['CHECK', 'the amount']], note: 'I only had the noodles', lv: ['Friendly', 'Clear', 'Formal'], cal: 'Reminder days', title: 'Send the bill, not the awkward text', link: '[your bill link]', red: 'press the red key', due: (x) => `Due ${x}. Drag to let them pick a later day`, vow: (x) => `They promise to pay on ${x}` },

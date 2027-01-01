@@ -2,7 +2,7 @@
   "name": "bilkira",
   "version": "0.1.0",
   "description": "Send a bill link instead of an awkward message. Self-hosted, free, no accounts.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "scripts": {

@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>把别人欠你的钱变成一个链接。对方可以付款、选日期，或者分期。</b><br>
-一个免费的开源工具，帮你把钱要回来，又不用硬着头皮开口。
+一个免费、源码公开的工具，帮你把钱要回来，又不用硬着头皮开口。
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0b6a4b" alt="MIT licence"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT%20%2B%20Commons%20Clause-0b6a4b" alt="MIT + Commons Clause"></a>
 </p>
 
 <p align="center"><a href="https://bc253181-coder.github.io/bilkira/film/?lang=zh"><img src="docs/film/play-zh.jpg" alt="看 80 秒宣传片" width="100%"></a><br><a href="https://bc253181-coder.github.io/bilkira/film/?lang=zh"><b>看 80 秒宣传片</b></a></p>
@@ -58,7 +58,7 @@ Bilkira 是公益项目。不收费，没有付费版，没有广告，也不接
 
 - **你自己来运行。** 自己部署一份，用自己的账号，填自己的 API key。
 - **我们不替你运营。** 没有公司，没有客服，也没有中央服务器。我们看不到你的账单，碰不到你的钱，也不管理任何人部署的版本。
-- **随便拿去改。** 代码用 MIT 许可证，可以直接用，可以改名，也可以在上面继续开发。
+- **可以自己用、自己改，不可以拿去卖。** 个人用、店家收自己的账都可以，也可以修改。不可以出售它，也不可以把实质上就是这个软件的产品或服务收费提供给别人。
 
 它按现状提供，不作保证。修复和答复要看有没有人有空。
 
@@ -169,6 +169,6 @@ npm test
 
 欢迎改进翻译和修正错误。所有页面和消息都有英语、华语和马来语，文案写在 [`public/js`](public/js) 各文件的开头。没有构建步骤：改完刷新，再跑 `npm test`。
 
-[MIT 许可证](LICENSE)。第三方文件见 [THIRD-PARTY.md](THIRD-PARTY.md)。
+[MIT 许可证加 Commons Clause](LICENSE)：可以自己用和修改，不可以出售。第三方文件见 [THIRD-PARTY.md](THIRD-PARTY.md)。
 
 *Bilkira 来自马来语：*bil* 是账单，*kira* 是算。*

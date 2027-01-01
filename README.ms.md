@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>Tukar hutang orang kepada anda menjadi satu pautan. Mereka boleh bayar, pilih tarikh atau bayar ansuran.</b><br>
-Alat percuma dan sumber terbuka untuk meminta wang anda semula tanpa rasa segan.
+Alat percuma, kod sumbernya boleh dilihat, untuk meminta wang anda semula tanpa rasa segan.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ Alat percuma dan sumber terbuka untuk meminta wang anda semula tanpa rasa segan.
 </p>
 
 <p align="center">
-<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0b6a4b" alt="Lesen MIT"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT%20%2B%20Commons%20Clause-0b6a4b" alt="MIT + Commons Clause"></a>
 </p>
 
 <p align="center"><a href="https://bc253181-coder.github.io/bilkira/film/?lang=ms"><img src="docs/film/play-ms.jpg" alt="Tonton filem 80 saat" width="100%"></a><br><a href="https://bc253181-coder.github.io/bilkira/film/?lang=ms"><b>Tonton filem 80 saat</b></a></p>
@@ -58,7 +58,7 @@ Bilkira ialah projek untuk kebaikan umum. Tiada bayaran, tiada versi berbayar, t
 
 - **Anda jalankan sendiri.** Pasang salinan anda sendiri, dengan akaun dan kunci API anda sendiri.
 - **Kami tidak mengendalikan apa-apa untuk anda.** Tiada syarikat, tiada khidmat pelanggan dan tiada pelayan pusat. Kami tidak dapat melihat bil anda, tidak menyentuh wang anda, dan tidak mengurus salinan sesiapa.
-- **Ambil dan ubah.** Kod ini menggunakan lesen MIT. Guna, tukar nama, atau bina sesuatu yang baharu daripadanya.
+- **Guna dan ubah, tetapi jangan jual.** Guna untuk diri sendiri atau untuk kutip hutang perniagaan anda sendiri, dan ubah sesuka hati. Anda tidak boleh menjualnya, atau mengenakan bayaran untuk produk atau perkhidmatan yang pada dasarnya ialah perisian ini.
 
 Ia disediakan seadanya, tanpa jaminan. Pembaikan dan jawapan bergantung pada masa lapang sukarelawan.
 
@@ -126,4 +126,4 @@ Ini projek untuk dipamerkan, bukan perniagaan. Tiada wang dibelanjakan untuk pel
 
 Buka [isu di GitHub](https://github.com/bc253181-coder/bilkira/issues). Isu boleh dibaca oleh semua orang, jadi jangan tulis nama, nombor telefon, pautan bil atau kunci. Untuk masalah keselamatan, lihat [SECURITY.md](SECURITY.md).
 
-[Lesen MIT](LICENSE). Fail pihak ketiga disenaraikan dalam [THIRD-PARTY.md](THIRD-PARTY.md).
+[Lesen MIT dengan Commons Clause](LICENSE): bebas diguna dan diubah, tidak boleh dijual. Fail pihak ketiga disenaraikan dalam [THIRD-PARTY.md](THIRD-PARTY.md).
