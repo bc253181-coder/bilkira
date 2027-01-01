@@ -122,6 +122,8 @@ Ia tidak boleh memaksa orang yang memang tidak mahu membayar. Ia membantu apabil
 
 ## Soalan
 
+Ini projek untuk dipamerkan, bukan perniagaan. Tiada wang dibelanjakan untuk pelayan atau API. Kami tidak menawarkan khidmat rundingan atau sokongan, dan tidak menyediakan kunci API atau perkhidmatan API.
+
 Buka [isu di GitHub](https://github.com/bc253181-coder/bilkira/issues). Isu boleh dibaca oleh semua orang, jadi jangan tulis nama, nombor telefon, pautan bil atau kunci. Untuk masalah keselamatan, lihat [SECURITY.md](SECURITY.md).
 
 [Lesen MIT](LICENSE). Fail pihak ketiga disenaraikan dalam [THIRD-PARTY.md](THIRD-PARTY.md).

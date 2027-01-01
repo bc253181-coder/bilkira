@@ -161,6 +161,8 @@ It won't make someone pay who has decided not to. It helps with people who forgo
 
 ## Questions
 
+This is a personal showcase project, not a business. No money was spent on servers or APIs for it. We offer no consulting or support service and provide no API keys or API service.
+
 Open an [issue](https://github.com/bc253181-coder/bilkira/issues). Please leave out names, phone numbers, bill links and keys, because issues are public. For a security problem, use the private route in [SECURITY.md](SECURITY.md).
 
 ## Contributing

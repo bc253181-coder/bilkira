@@ -161,6 +161,8 @@ npm test
 
 ## 有问题
 
+这是一个用来展示的作品项目，不是生意。我们没有为它花钱买服务器或 API。不提供咨询或客服服务，也不提供任何 API 或 API key。
+
 到 [Issues](https://github.com/bc253181-coder/bilkira/issues) 提问。Issues 是公开的，请不要写上名字、电话、账单链接和 key。安全漏洞请按 [SECURITY.md](SECURITY.md) 里的方法私下报告。
 
 ## 参与
