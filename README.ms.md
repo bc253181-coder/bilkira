@@ -21,6 +21,22 @@ Alat percuma dan sumber terbuka untuk meminta wang anda semula tanpa rasa segan.
 
 ![Pautan bil dibuat, dibuka dan dijawab](docs/demo.gif)
 
+## Apa yang sudah diuji, dan perlu tahu dahulu
+
+**Bukan untuk untung.** Bilkira ialah projek untuk kebaikan umum: percuma, tiada apa untuk dibeli dan tiada derma.
+
+<p align="center"><a href="https://github.com/bc253181-coder/bilkira/releases/download/v0.1.0/Bilkira_test.mp4"><img src="docs/proof.gif" alt="Ujian: satu bil ujian tertunggak, kemudian peringatan tiba di Telegram" width="320"></a><br><a href="https://github.com/bc253181-coder/bilkira/releases/download/v0.1.0/Bilkira_test.mp4">Muat turun video ujian (23 saat, teks dalam bahasa Cina)</a></p>
+
+Video ini disusun daripada tangkapan skrin sebenar satu ujian, dengan nama dan jumlah rekaan. Ia bukan rakaman skrin berterusan.
+
+- **Sudah diuji:** ujian automatik; bot Telegram sebenar menghantar peringatan bil tertunggak, sekali sahaja, semasa Bilkira berjalan pada sebuah komputer.
+- **Belum diuji:** pemasangan satu klik ke Cloudflare, jadi peringatan ketika komputer anda dimatikan belum terbukti.
+- **Peringatan dihantar kepada anda.** Orang yang berhutang tidak menerima apa-apa sehingga anda menekan hantar. WhatsApp tidak diautomatikkan.
+- **Guna kunci anda sendiri.** Cipta bot sendiri, dan jangan kongsi tokennya.
+- **Tiada audit keselamatan pihak ketiga.** Kod ditulis dengan bantuan AI.
+- Kami tidak mengendalikan sebarang perkhidmatan atau salinan orang lain: anda yang memasangnya, dan anda bertanggungjawab atas penggunaannya serta peraturan tempatan.
+- Teks bahasa Melayu belum disemak oleh penutur asli.
+
 ## Mengapa
 
 Kawan anda belum bayar duit makan malam. Anda taip mesej, padam, taip semula, kemudian diam seminggu lagi.

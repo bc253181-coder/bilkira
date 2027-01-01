@@ -21,6 +21,22 @@ A free, open-source tool for asking for your money back without the awkward text
 
 ![A bill link being made, opened and answered](docs/demo.gif)
 
+## Tested, and what to know first
+
+**Non-profit.** Bilkira is a public-good project: free, with nothing to buy and nothing to donate.
+
+<p align="center"><a href="https://github.com/bc253181-coder/bilkira/releases/download/v0.1.0/Bilkira_test.mp4"><img src="docs/proof.gif" alt="Test run: an overdue test bill, then the reminder arriving on Telegram" width="320"></a><br><a href="https://github.com/bc253181-coder/bilkira/releases/download/v0.1.0/Bilkira_test.mp4">Download the test video (23 s, captions in Chinese)</a></p>
+
+The video is put together from real screenshots of one test run, with made-up names and amounts. It is not a continuous screen recording.
+
+- **Tested:** automated tests; a live Telegram bot delivering the reminder for an overdue bill, once, with Bilkira running on one computer.
+- **Not tested yet:** the one-click Cloudflare deployment, so reminders while your computer is off are unproven.
+- **The reminder comes to you.** Nothing reaches the person who owes you until you press send. WhatsApp is never automated.
+- **Use your own keys.** Create your own bot, and never share or post its token.
+- **No third-party security audit** has been done. The code was written with AI help.
+- We don't run a service or manage anyone's copy: you host it, and you are responsible for how you use it and for following your local rules.
+- The Malay text has not been checked by a native speaker.
+
 ## Why
 
 Someone owes you for dinner. You type a message, delete it, type it again, and say nothing for another week.
