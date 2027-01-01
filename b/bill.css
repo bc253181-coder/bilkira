@@ -52,3 +52,6 @@ body { background: var(--pine); }
 .top .langs [aria-pressed=true], .top .langs [aria-current] { border-color: var(--cream); }
 .do > .btn.pay { background: var(--mint); color: var(--ink); } .do > .btn.pay:hover { background: #fff; }
 main :focus-visible { outline-color: var(--cream); } .opts :focus-visible, .panel :focus-visible { outline-color: var(--ink); }
+.lines .left { font-weight: 800; }
+.owner { color: #fff; border: 2px dashed currentColor; border-radius: var(--r); padding: 14px; display: grid; gap: 10px; }
+.owner p { font-size: 13px; } .do .owner .btn.pay { background: var(--sun); color: var(--ink); }

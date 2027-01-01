@@ -11,6 +11,7 @@ const T = {
     check: (n) => (n ? `Before you confirm, your bank app should show the name ${n}. If it shows someone else, stop and ask.` : 'Before you confirm, check the name your bank app shows. If you don’t recognise it, stop and ask.'), noPay: (n) => `${n || 'The sender'} hasn’t added payment details. Ask them how they’d like to be paid.`,
     dateT: 'Which day can you pay?', week: 'In a week', two: 'In two weeks', month: 'End of the month', next: 'In a month', other: 'Another date', okDate: (d) => `I’ll pay on ${d}`, choose: 'Choose a day',
     splitT: 'How many monthly payments?', first: 'First payment on', okSplit: 'Ask to pay this way', wrongT: 'What looks wrong?', wrongP: 'For example: I only had one coffee.', okWrong: 'Send this', claimT: 'Tell them you’ve paid?', claimP: 'They will check their account and confirm.', okClaim: 'Yes, I’ve paid',
+    mine: 'Only you can see this', mark: 'Mark as paid', markQ: (a) => `Mark the remaining ${a} as paid?`, markP: 'All reminders stop. You can undo this.', markYes: 'Yes, it’s paid', undo: 'Undo “paid”',
     sendT: 'One last step', sendP: (n) => `Send this answer to ${n || 'them'} so they know.`, copyMsg: 'Copy the message',
     st: { checking: ['Waiting for confirmation', 'You said you’ve paid. They’re checking their account.'], proposed: ['Your request was sent', 'They need to agree to this plan first.'], disputed: ['They’re looking into it', 'You said something is wrong. Reminders are on hold.'], paid: ['All paid. Thank you!', 'Nothing left to do.'], closed: ['This bill is closed', 'Nothing left to do.'], paused: ['This bill is on hold', 'Nothing to do right now.'] },
     agreed: (d) => [`Noted for ${d}`, 'You won’t get a reminder before then.'], bad: 'This link doesn’t work', badP: 'It may have been cut off when it was copied. Ask the sender for a new one.', err: 'That didn’t go through. Please try again.', slow: 'Too many changes today. Please message them directly.', foot: 'This page only shows the bill. It never takes, holds or moves money. Anyone who has the link can read it.',
@@ -22,6 +23,7 @@ const T = {
     check: (n) => (n ? `确认付款前，银行 App 应该显示收款人 ${n}。如果是别的名字，先停下来问清楚。` : '确认付款前，看一下银行 App 显示的收款人。不认识的话，先停下来问清楚。'), noPay: (n) => `${n || '对方'}还没填收款方式，直接问一下怎么付。`,
     dateT: '你哪一天可以付？', week: '一周后', two: '两周后', month: '月底', next: '一个月后', other: '其他日期', okDate: (d) => `我 ${d} 付`, choose: '选一个日期',
     splitT: '分几个月付？', first: '第一次付款日', okSplit: '申请这样付', wrongT: '哪里不对？', wrongP: '例如：我只喝了一杯咖啡。', okWrong: '发送', claimT: '告诉对方你已经付了？', claimP: '对方会查账户，然后确认。', okClaim: '对，我付了',
+    mine: '只有你看得到', mark: '标记已付', markQ: (a) => `把剩下的 ${a} 标记为已付？`, markP: '所有提醒会停止。点错了可以撤销。', markYes: '对，已经收到', undo: '撤销“已付”',
     sendT: '最后一步', sendP: (n) => `把这条回复发给${n || '对方'}，让对方知道。`, copyMsg: '复制这条消息',
     st: { checking: ['等对方确认', '你说已经付款，对方正在查账户。'], proposed: ['申请已发出', '需要对方先同意这个付款方式。'], disputed: ['对方正在核对', '你说账单有问题，提醒已经暂停。'], paid: ['已付清，谢谢！', '不用再做什么了。'], closed: ['这张账单已结束', '不用再做什么了。'], paused: ['这张账单已暂停', '目前不用做什么。'] },
     agreed: (d) => [`已记下，${d} 付`, '到那天之前不会再收到提醒。'], bad: '这个链接打不开', badP: '可能复制时少了一段。请对方重新发一次。', err: '没有发送成功，请再试一次。', slow: '今天改的次数太多了，请直接联系对方。', foot: '这个页面只显示账单，不收款、不碰钱。拿到链接的人都能看到内容。',
@@ -33,6 +35,7 @@ const T = {
     check: (n) => (n ? `Sebelum sahkan, aplikasi bank patut menunjukkan nama ${n}. Jika nama lain, berhenti dan tanya dahulu.` : 'Sebelum sahkan, semak nama penerima dalam aplikasi bank. Jika tidak kenal, berhenti dan tanya dahulu.'), noPay: (n) => `${n || 'Penghantar'} belum isi cara bayaran. Tanya terus kepada mereka.`,
     dateT: 'Hari mana anda boleh bayar?', week: 'Seminggu lagi', two: 'Dua minggu lagi', month: 'Hujung bulan', next: 'Sebulan lagi', other: 'Tarikh lain', okDate: (d) => `Saya bayar pada ${d}`, choose: 'Pilih tarikh',
     splitT: 'Berapa bulan ansuran?', first: 'Bayaran pertama pada', okSplit: 'Minta bayar begini', wrongT: 'Apa yang tidak betul?', wrongP: 'Contoh: Saya minum secawan kopi sahaja.', okWrong: 'Hantar', claimT: 'Beritahu anda sudah bayar?', claimP: 'Mereka akan semak akaun dan sahkan.', okClaim: 'Ya, saya sudah bayar',
+    mine: 'Hanya anda nampak', mark: 'Tandakan sudah dibayar', markQ: (a) => `Tandakan baki ${a} sebagai sudah dibayar?`, markP: 'Semua peringatan berhenti. Anda boleh buat asal.', markYes: 'Ya, sudah diterima', undo: 'Batalkan “sudah dibayar”',
     sendT: 'Langkah terakhir', sendP: (n) => `Hantar jawapan ini kepada ${n || 'mereka'}.`, copyMsg: 'Salin mesej',
     st: { checking: ['Menunggu pengesahan', 'Anda kata sudah bayar. Mereka sedang menyemak akaun.'], proposed: ['Permintaan dihantar', 'Mereka perlu setuju dahulu.'], disputed: ['Sedang disemak', 'Anda kata ada kesilapan. Peringatan ditangguhkan.'], paid: ['Selesai dibayar. Terima kasih!', 'Tiada apa-apa lagi.'], closed: ['Bil ini sudah ditutup', 'Tiada apa-apa lagi.'], paused: ['Bil ini ditangguhkan', 'Tiada apa-apa buat masa ini.'] },
     agreed: (d) => [`Dicatat untuk ${d}`, 'Tiada peringatan sebelum tarikh itu.'], bad: 'Pautan ini tidak berfungsi', badP: 'Mungkin terpotong semasa disalin. Minta pautan baharu.', err: 'Tidak berjaya. Sila cuba lagi.', slow: 'Terlalu banyak perubahan hari ini. Sila mesej mereka terus.', foot: 'Halaman ini hanya memaparkan bil. Ia tidak menerima atau memindahkan wang. Sesiapa yang ada pautan boleh membacanya.',
@@ -80,11 +83,30 @@ function slip() {
     h('dl', { class: 'lines' },
       v.items.map((i) => h('div', {}, h('dt', {}, i.label), h('dd', {}, m(i.amount)))),
       h('div', { class: 't' }, h('dt', {}, t.total), h('dd', {}, m(v.amount))),
-      v.paid > 0 && !done && [h('div', { class: 'done' }, h('dt', {}, t.paidSo), h('dd', {}, '−' + m(v.paid))), h('div', {}, h('dt', {}, t.leftNow), h('dd', {}, m(v.amount - v.paid)))]));
+      // Only a live link knows what has been paid; a bill stored inside its link cannot change.
+      key && [h('div', { class: 'done' }, h('dt', {}, t.paidSo), h('dd', {}, m(v.paid))), h('div', { class: 'left' }, h('dt', {}, t.leftNow), h('dd', {}, m(v.amount - v.paid)))]));
 }
 
 const note = ([a, b], wait) => h('div', { class: 'note' + (wait ? ' wait' : ''), role: 'status' }, h('h2', {}, a), h('p', {}, b));
 function home() {
+  return [owner(), ...answers()];
+}
+// Shown only when the server says the person looking is signed in as the owner.
+function owner() {
+  const o = v.owner;
+  if (!o || v.status === 'closed' || (v.status === 'paid' && !o.undo)) return null;
+  const done = v.status === 'paid';
+  return h('div', { class: 'owner' }, h('p', {}, t.mine),
+    h('button', { type: 'button', class: done ? 'btn quiet' : 'btn pay', onclick: () => (done ? mine('unmark') : render(panel(t.markQ(money(v.amount - v.paid, v.currency)), h('p', {}, t.markP), h('button', { type: 'button', class: 'btn pay', onclick: () => mine('markpaid') }, t.markYes), back()))) }, done ? t.undo : '✓ ' + t.mark));
+}
+async function mine(type) {
+  const r = await fetch(`../api/bills/${v.owner.id}/act`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ type }) }).catch(() => null);
+  if (!r?.ok) return render(panel(t.err, back()));
+  const lang = v.lang;
+  await open();
+  v.lang = lang; render();
+}
+function answers() {
   if (v.status !== 'open') return [note(t.st[v.status], !['paid', 'closed'].includes(v.status)), ...(['proposed', 'disputed'].includes(v.status) ? [payBtn()] : [])];
   return [
     fresh && v.plan && note(t.agreed(day(now().date, v.lang))),
