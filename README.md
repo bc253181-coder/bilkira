@@ -115,6 +115,10 @@ npm test
 
 ## How the reminders work
 
+- **Paid some other way?** Tap **Mark as paid** on the dashboard, or on the bill page while you're signed in, and confirm. Reminders stop at once. **Undo “paid”** reverses a mistake. The other person only ever sees “I have paid”.
+- **Instalments stay on one link.** Record each part as it arrives; the same link shows total, paid and left, and turns to paid when nothing is left. No new link.
+- Both need your own deployment. A link from the free no-server page holds the bill inside itself, so it can't change.
+
 - Six reminders at most, on days 0, 3, 7, 14, 21 and 35 after the due date. Then it stops.
 - Three tones: friendly, clear, formal. The formal one states facts and leaves a way to answer. None of them threaten.
 - Only between 10:00 and 20:00 in your time zone, and never more than three in seven days. You can change the hours, within 8:00 to 21:00.

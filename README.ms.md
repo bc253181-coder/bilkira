@@ -93,6 +93,10 @@ Langkah melalui baris arahan ada dalam [README bahasa Inggeris](README.md#run-yo
 
 ## Cara peringatan berfungsi
 
+- **Dibayar dengan cara lain?** Tekan **Tandakan sudah dibayar** di papan pemuka, atau pada halaman bil semasa anda log masuk, dan sahkan. Peringatan terus berhenti. **Batalkan “sudah dibayar”** jika tersilap. Orang yang berhutang hanya nampak “Saya sudah bayar”.
+- **Ansuran kekal pada satu pautan.** Rekod setiap bayaran apabila diterima; pautan yang sama menunjukkan jumlah, sudah dibayar dan baki, dan bertukar kepada sudah dibayar apabila baki sifar. Tiada pautan baharu.
+- Kedua-duanya perlukan pemasangan anda sendiri. Pautan daripada halaman percuma tanpa pelayan menyimpan bil di dalam pautan, jadi ia tidak boleh berubah.
+
 - Paling banyak enam peringatan, pada hari ke-0, 3, 7, 14, 21 dan 35 selepas tarikh akhir. Selepas itu ia berhenti.
 - Tiga nada: mesra, jelas, rasmi. Nada rasmi pun hanya menyatakan fakta. Tiada ugutan.
 - Hanya antara 10:00 pagi hingga 8:00 malam mengikut zon waktu anda, dan tidak lebih tiga kali dalam tujuh hari.

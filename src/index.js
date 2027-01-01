@@ -160,7 +160,11 @@ async function api(req, env, ctx) {
     const settings = await getSettings(db);
     const row = await db.prepare('SELECT * FROM bills WHERE token = ?').bind(m[1]).first();
     if (!row) return fail('missing', 404);
-    if (method === 'GET') return json(publicView(JSON.parse(row.data), settings));
+    if (method === 'GET') {
+      const bill = JSON.parse(row.data), view = publicView(bill, settings);
+      // Only the signed-in owner learns the bill's id, which the owner's buttons need.
+      return json((await loggedIn(req, env, now)) ? { ...view, owner: { id: row.id, undo: bill.status === 'paid' && !!bill.undo } } : view);
+    }
     if (method !== 'POST') return fail('method', 405);
     const { n } = await db.prepare("SELECT COUNT(*) AS n FROM events WHERE bill_id = ? AND by = 'them' AND at > ?").bind(row.id, now - 864e5).first();
     if (n >= 8) return fail('slow', 429);

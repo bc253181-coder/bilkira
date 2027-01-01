@@ -85,6 +85,23 @@ test('after you send, the next one waits three days', async () => {
   const r = (await call('POST', `/bills/${b.id}/act`, { type: 'sent' })).data;
   assert.equal(r.step, 1); sent = []; await tick(); assert.equal(sent.length, 0);
 });
+test('one link shows each part payment, then paid; only the owner can mark it', async () => {
+  const x = (await call('POST', '/bills', bill({ to: 'Parts' }))).data, mine = cookie, link = async () => (await call('GET', `/r/${x.token}`)).data;
+  assert.deepEqual((await link()).owner, { id: x.id, undo: false });
+  await call('POST', `/bills/${x.id}/act`, { type: 'pay', amount: 2500 });
+  cookie = '';
+  let v = await link();
+  assert.equal(v.owner, undefined); assert.equal(v.amount, 10000); assert.equal(v.paid, 2500);
+  assert.equal((await call('POST', `/r/${x.token}`, { type: 'markpaid' })).status, 400);
+  assert.equal((await call('POST', `/bills/${x.id}/act`, { type: 'markpaid' })).status, 401);
+  cookie = mine;
+  await call('POST', `/bills/${x.id}/act`, { type: 'markpaid' });
+  sent = []; await tick(); assert.equal(sent.length, 0);
+  v = await link(); assert.equal(v.status, 'paid'); assert.equal(v.paid, 10000); assert.deepEqual(v.owner, { id: x.id, undo: true });
+  await call('POST', `/bills/${x.id}/act`, { type: 'unmark' });
+  v = await link(); assert.equal(v.status, 'open'); assert.equal(v.paid, 2500);
+  await call('DELETE', `/bills/${x.id}`);
+});
 test('the bill page works without login and hides private details', async () => {
   const mine = cookie; cookie = '';
   const v = (await call('GET', `/r/${b.token}`)).data;

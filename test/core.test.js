@@ -96,6 +96,15 @@ test('paid, disputed, paused, claimed and closed bills send nothing', () => {
   for (const a of [{ type: 'pay', amount: 10000 }, { type: 'dispute' }, { type: 'pause' }, { type: 'claim' }, { type: 'close' }]) assert.equal(K.next(you(mk(), a, t0), s), null, a.type);
   assert.ok(K.next(you(you(mk(), { type: 'pause' }, t0), { type: 'reopen' }, t0), s));
 });
+test('marking as paid settles the rest, silences reminders and can be undone', () => {
+  const part = you(mk(), { type: 'pay', amount: 2500 }, t0);
+  const done = you(part, { type: 'markpaid' }, t0);
+  assert.equal(done.status, 'paid'); assert.equal(K.left(done), 0); assert.equal(K.next(done, s), null); assert.deepEqual(K.forecast(done, s, t0), []);
+  const back = you(done, { type: 'unmark' }, t0);
+  assert.equal(back.status, 'open'); assert.equal(back.paid, 2500); assert.deepEqual(K.next(back, s), K.next(part, s));
+  for (const type of ['markpaid', 'unmark']) assert.throws(() => them(mk(), { type }, t0), K.BadInput, type);
+  assert.throws(() => you(mk(), { type: 'unmark' }, t0), K.BadInput);
+});
 test('the other person cannot mark a bill paid or change your side', () => {
   for (const type of ['pay', 'sent', 'close', 'accept', 'reopen', 'notpaid', 'constructor']) assert.throws(() => them(mk(), { type, amount: 10000 }, t0), K.BadInput, type);
   assert.throws(() => them(you(mk(), { type: 'pay', amount: 10000 }, t0), { type: 'dispute' }, t0), K.BadInput);

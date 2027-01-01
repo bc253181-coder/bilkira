@@ -188,7 +188,7 @@ const usePlan = (b, plan, today) => {
   const missed = b.plan && current(b).date < today;
   return { ...b, status: 'open', plan, planBase: b.paid, proposal: null, step: 0, stepAt: 0, broken: b.broken + (missed ? 1 : 0) };
 };
-const MINE = ['share', 'sent', 'skip', 'pay', 'plan', 'accept', 'decline', 'notpaid', 'reopen', 'pause', 'close', 'dispute', 'claim'];
+const MINE = ['share', 'sent', 'skip', 'pay', 'markpaid', 'unmark', 'plan', 'accept', 'decline', 'notpaid', 'reopen', 'pause', 'close', 'dispute', 'claim'];
 const THEIRS = ['claim', 'plan', 'dispute'];
 
 /**
@@ -197,7 +197,7 @@ const THEIRS = ['claim', 'plan', 'dispute'];
  */
 export function act(b, a, { now, by, settings }) {
   if (!(by === 'you' ? MINE : THEIRS).includes(a?.type)) bad('action');
-  if (['paid', 'closed'].includes(b.status) && !(by === 'you' && a.type === 'reopen')) bad('finished');
+  if (['paid', 'closed'].includes(b.status) && !(by === 'you' && ['reopen', 'unmark'].includes(a.type))) bad('finished');
   const today = dateIn(now, settings.tz);
   const log = (type, data = {}) => ({ at: now, by, type, data });
   switch (a.type) {
@@ -218,6 +218,11 @@ export function act(b, a, { now, by, settings }) {
       const moved = x.plan && current(x).part !== before.part;
       return { bill: { ...x, step: moved ? 0 : x.step, stepAt: moved ? 0 : now }, event: log('part', { amount: a.amount }) };
     }
+    case 'markpaid': // the money arrived some other way: settle what is left, and keep what it was for an undo
+      return { bill: { ...b, paid: b.amount, status: 'paid', proposal: null, undo: { paid: b.paid, status: b.status, proposal: b.proposal } }, event: log('paid', { amount: left(b) }) };
+    case 'unmark':
+      if (b.status !== 'paid' || !b.undo) bad('action');
+      return { bill: { ...b, ...b.undo, undo: null }, event: log('unmark') };
     case 'claim':
       return { bill: { ...b, status: 'checking' }, event: log('claim') };
     case 'notpaid':
